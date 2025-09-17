@@ -1,0 +1,20 @@
+streamlit
+streamlit-webrtc
+plotly
+fastapi
+uvicorn
+requests
+transformers
+torch
+openai-whisper
+opencv-python
+yolov8
+python-docx
+PyPDF2
+
+# Auth & DB
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+sqlalchemy
+pydantic-settings
