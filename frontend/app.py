@@ -1,4 +1,3 @@
-
 import streamlit as st
 import requests
 import re
@@ -10,8 +9,7 @@ BACKEND_URL = "http://127.0.0.1:8000"
 # --- HELPERS ---
 def is_valid_email(email):
     """Simple regex for email validation."""
-    pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}
-
+    pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$'
     return re.match(pattern, email)
 
 # --- API CALLS & AUTH LOGIC ---

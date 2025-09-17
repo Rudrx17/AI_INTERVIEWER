@@ -8,6 +8,7 @@ class UserCreate(BaseModel):
     role: Literal['user', 'recruiter']
 
 class UserInDB(BaseModel):
+    id: int
     email: str
     role: str
 

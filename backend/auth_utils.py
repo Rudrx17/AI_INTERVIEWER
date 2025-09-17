@@ -54,4 +54,4 @@ def get_current_user(token: str = Depends(oauth2_scheme), db: Session = Depends(
     if user is None or user.role != role:
         raise credentials_exception
         
-    return UserInDB(email=user.email, role=user.role)
+    return UserInDB(id=user.id, email=user.email, role=user.role)
